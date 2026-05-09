@@ -16,5 +16,11 @@
     "name": "Johnson",
     "email": "johnson@example.com",
     "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "vara",
+    "email": "cara@gmail.com",
+    "team": "backend"
   }
 ]
