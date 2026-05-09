@@ -1,0 +1,20 @@
+[
+  {
+    "id": 123,
+    "name": "Testing123",
+    "email": "vara@mailintor.com",
+    "team": "QA"
+  },
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Johnson",
+    "email": "johnson@example.com",
+    "team": "backend"
+  }
+]
